@@ -1,6 +1,6 @@
-```
-Feature: Logout
+### Feature: Logout
 
+```
   Scenario: User Logout
     As a registered user
     I want to logout

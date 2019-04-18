@@ -1,7 +1,8 @@
-Feature: Login
+# Feature: User session login
+
+## Scenario: User login with password
 
 ```
-  Scenario: User Login
     As a registered user
     I want to log in
     Because I want to access content
@@ -13,8 +14,9 @@ Feature: Login
     And I see "You are now logged in." notice
 ```
 
+## Scenario: User login forgotten password
+
 ```
-  Scenario: User Forgot password
     As a registered user
     I want to log in
     Because I want to access content
@@ -24,4 +26,14 @@ Feature: Login
     And enter my email
     And click on "Yes I have forgotten my password"
     Then I should receive an email with a link to reset my password
+```
+
+## Feature: User session logout
+```
+    As a authentified user
+    I want to log out
+    Because I will do something else
+    When I click on "Log out"
+    Then my session should end
+	And I should be redirected to the home page
 ```

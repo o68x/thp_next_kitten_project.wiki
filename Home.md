@@ -1,5 +1,13 @@
 Welcome to the thp_next_kitten_project wiki!
 
+# Application setup
+
+* [] Bootstrap theme
+* [] Application layout elements (navbar, main %yield%, footer)
+* [] API: Active storage AWS
+* [] API: Sendgrid
+* [] API: Stripe
+
 # User Stories
 
 ## User
@@ -14,6 +22,10 @@ Welcome to the thp_next_kitten_project wiki!
 
 * [[View all items|User-list-items]]
 * [[View item details page|User-item-show]]
+
+### User information
+
+* [[View user profile|User-profile]]
 
 ## Shopping Cart
 

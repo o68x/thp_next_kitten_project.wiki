@@ -14,8 +14,7 @@ Welcome to the thp_next_kitten_project wiki!
 
 ### User sessions
 
-* [[Login|User-login]]
-* [[Logout|User-logout]]
+* [[Login|User-session-in-out]]
 * [[Sign-up|User-sign-up]]
 
 ### User navigation

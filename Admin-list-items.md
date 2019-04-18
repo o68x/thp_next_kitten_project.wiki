@@ -1,3 +1,4 @@
+### Feature: index items
 ```
 	I want to (Items):
 		view a list of all items
@@ -14,8 +15,23 @@
 				money earned
 				?
 		Because I need information to see if the business is good
-Because I want to sell more kittens
+	Because I want to sell more kittens
+```
 
+### Feature: index statistics
+```
+	I want to see basic statistics
+				number of items
+				average price
+				quantity sold
+				money earned
+				?
+		Because I need information to see if the business is good
+		Because I want to sell more kittens
+```
+
+### Feature: 
+```
 		when in list view:
 		remove items from the list
 		add items to the list

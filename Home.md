@@ -17,3 +17,6 @@ Welcome to the thp_next_kitten_project wiki!
 
 * [[Login|Admin-login]]
 * [[Logout|Admin-logout]]
+
+* [[List users|Admin-list-users]]
+* [[List items|Admin-list-items]]

@@ -8,5 +8,7 @@ Welcome to the thp_next_kitten_project wiki!
 * [[User logout|User-logout]]
 * [[User sign-up|User-sign-up]]
 
-## Cart
+## Shopping Cart
 
+* [[Add to cart|Shopping-add-to-cart]]
+* [[Payment|Shopping-payment]]

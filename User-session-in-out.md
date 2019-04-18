@@ -35,5 +35,6 @@
     Because I will do something else
     When I click on "Log out"
     Then my session should end
+    And I see "You are now logged out." notice
 	And I should be redirected to the home page
 ```

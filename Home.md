@@ -37,3 +37,7 @@ Welcome to the thp_next_kitten_project wiki!
 
 * [[List items|Admin-list-items]]
 * [[CRUD item|Admin-item]]
+
+### Shopping cart admin
+
+* [[List carts|Admin-list-carts]]

@@ -1,24 +1,30 @@
+### Feature: index users
 ```As a logged in administrator:
 I want to (Users)
 be able to list all users
 Because I might need to to access some information
+```
 
-be able to view details for users
+### Feature: show user
+```As a logged in administrator:
+I want to (Users)
+be able to be able to view details for users
 	email, name, etc
 	past and current carts, orders, stripe payments
-be able to delete a user account
-be able to correct/update a user account
 Because that’s my job
 ```
 
+### Features: create/delete users
 ```As a logged in administrator:
 I want to (Users)
 	be able to add/remove users from the db
 	Because the list has to be updated
-be able to view details for users
-	email, name, etc
-	past and current carts, orders, stripe payments
-be able to delete a user account
-be able to correct/update a user account
+```
+
+### Feature: update users
+```As a logged in administrator:
+I want to (Users)
+	be able to edit the user information
+	Because the information has to be updated
 Because that’s my job
 ```

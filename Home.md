@@ -15,8 +15,15 @@ Welcome to the thp_next_kitten_project wiki!
 
 ## Administration dashboard
 
+### Session
+
 * [[Login|Admin-login]]
 * [[Logout|Admin-logout]]
-    
+
+### User admin
+
 * [[List users|Admin-list-users]]
+
+### Item admin
+
 * [[List items|Admin-list-items]]

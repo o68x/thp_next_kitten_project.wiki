@@ -13,10 +13,13 @@ Welcome to the thp_next_kitten_project wiki!
 ### User navigation
 
 * [[View all items|User-list-items]]
+* [[View item details page|User-item-show]]
 
 ## Shopping Cart
 
-* [[Add to cart|Shopping-add-to-cart]]
+* [[Add item to cart|Shopping-add-to-cart]]
+* [[View current shopping cart content|Shopping-view-cart]]
+* [[Remove item from cart|Shopping-delete-item]]
 * [[Payment|Shopping-payment]]
 
 ## Administration dashboard

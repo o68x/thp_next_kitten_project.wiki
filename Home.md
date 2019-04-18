@@ -4,9 +4,15 @@ Welcome to the thp_next_kitten_project wiki!
 
 ## User
 
+### User sessions
+
 * [[Login|User-login]]
 * [[Logout|User-logout]]
 * [[Sign-up|User-sign-up]]
+
+### User navigation
+
+* [[View all items|User-list-items]]
 
 ## Shopping Cart
 

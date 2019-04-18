@@ -1,7 +1,6 @@
+### Feature : Sign up
+
 ```
-Feature : Sign up
-
-
   Scenario: User sign up
     As a user
     I want to sign up

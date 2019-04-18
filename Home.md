@@ -36,3 +36,4 @@ Welcome to the thp_next_kitten_project wiki!
 ### Item admin
 
 * [[List items|Admin-list-items]]
+* [[CRUD item|Admin-item]]

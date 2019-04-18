@@ -5,9 +5,9 @@
 			with informations:
 				name
 				price
-				discount
+				discount?
 				how many sold
-				total gross earned
+				total gross earned?
 			with buttons:
 				to delete item
 				to go to item show view

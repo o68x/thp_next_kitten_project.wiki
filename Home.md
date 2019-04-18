@@ -2,11 +2,11 @@ Welcome to the thp_next_kitten_project wiki!
 
 # Application setup
 
-* [] Bootstrap theme
-* [] Application layout elements (navbar, main %yield%, footer)
-* [] API: Active storage AWS
-* [] API: Sendgrid
-* [] API: Stripe
+* [ ] Bootstrap theme
+* [ ] Application layout elements (navbar, main %yield%, footer)
+* [ ] API: Active storage AWS
+* [ ] API: Sendgrid
+* [ ] API: Stripe
 
 # User Stories
 

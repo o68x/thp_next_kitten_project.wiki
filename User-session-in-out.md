@@ -28,7 +28,7 @@
     Then I should receive an email with a link to reset my password
 ```
 
-## Feature: User session logout
+# Feature: User session logout
 ```
     As a authentified user
     I want to log out

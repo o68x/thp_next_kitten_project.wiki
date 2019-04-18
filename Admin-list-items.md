@@ -24,9 +24,10 @@ Because I want to sell more kittens
 		open the details view for the items
 	Because I want to have an assortment that is up to date
 
-	when in details view:
-change all the details of the item
-change the picture
-delete item
+		when in details view:
+		change all the details of the item
+		change the picture
+		delete item
+
 		Because things change
 ```

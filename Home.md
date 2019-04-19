@@ -26,6 +26,10 @@ Welcome to the thp_next_kitten_project wiki!
 
 * [[View user profile|User-profile]]
 
+### User Mailer
+
+* [[Welcome - Email]]
+
 ## Shopping Cart
 
 * [[Add item to cart|Shopping-add-to-cart]]

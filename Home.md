@@ -21,7 +21,7 @@ Welcome to the thp_next_kitten_project wiki!
 
 * [[View all items|User-list-items]]
 * [[View item details page|User-item-show]]
-* [[View  landing page item|User-landing-page]]
+* [[View  landing page|User-landing-page]]
 
 ### User information
 

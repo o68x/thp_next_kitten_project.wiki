@@ -38,6 +38,11 @@ Welcome to the thp_next_kitten_project wiki!
 * [[Remove item from cart|Shopping-delete-item]]
 * [[Payment|Shopping-payment]]
 
+## Selling cats
+
+* [[Create cat|Selling-create-cat]]
+
+
 ## Administration dashboard
 
 ### Session

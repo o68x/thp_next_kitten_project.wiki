@@ -40,7 +40,7 @@ Welcome to the thp_next_kitten_project wiki!
 
 ## Selling cats
 
-* [[Create cat|Selling-create-cat]]
+* [[Create cat|Sell-a-cat-Image]]
 
 
 ## Administration dashboard
